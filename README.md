@@ -25,6 +25,7 @@ brew uninstall <previous-tap>/<formula>
 brew untrust --tap <previous-tap>
 brew untap <previous-tap>
 brew tap ottdy/tap
+brew trust --tap ottdy/tap
 brew install ottdy/tap/<formula>
 ```
 
