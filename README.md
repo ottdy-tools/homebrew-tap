@@ -22,6 +22,7 @@ Homebrew keeps an installed tap under the name it was added with. If you tapped 
 
 ```sh
 brew uninstall <previous-tap>/<formula>
+brew untrust --tap <previous-tap>
 brew untap <previous-tap>
 brew tap ottdy/tap
 brew install ottdy/tap/<formula>
