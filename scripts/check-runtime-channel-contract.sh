@@ -3,7 +3,7 @@ set -eu
 
 ROOT=$(CDPATH='' cd -- "$(dirname -- "$0")/.." && pwd)
 umask 077
-WORK=$(mktemp -d "${TMPDIR:-/tmp}/silee-tools-formula-channel.XXXXXX")
+WORK=$(mktemp -d "${TMPDIR:-/tmp}/ottdy-formula-channel.XXXXXX")
 trap 'rm -rf "$WORK"' EXIT HUP INT TERM
 
 check_formula() {

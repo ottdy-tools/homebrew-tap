@@ -1,11 +1,13 @@
+![ottdy; — Open Terminal. Today. / Open Throttle. Today.](.github/assets/ottdy-banner.png)
+
 # homebrew-tap
 
-Homebrew formulae for silee-tools projects.
+Homebrew formulae for ottdy projects.
 
 ## Usage
 
 ```sh
-brew tap silee-tools/tap
+brew tap ottdy/tap
 brew install git-tidy
 brew install git-update-default
 brew install jg
@@ -13,6 +15,17 @@ brew install totp
 ```
 
 `totp` uses macOS Keychain and is available on macOS only.
+
+### Moving from the previous tap name
+
+Homebrew keeps an installed tap under the name it was added with. If you tapped this repository under its previous organization name, uninstall its formulae, remove that tap, and install them again from `ottdy/tap`. List the tap names with `brew tap` and the installed formulae with `brew list --full-name`.
+
+```sh
+brew uninstall <previous-tap>/<formula>
+brew untap <previous-tap>
+brew tap ottdy/tap
+brew install ottdy/tap/<formula>
+```
 
 ## Local verification
 
