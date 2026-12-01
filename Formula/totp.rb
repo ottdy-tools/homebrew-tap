@@ -11,15 +11,13 @@ class Totp < Formula
 
   depends_on :macos
 
-  on_macos do
-    if Hardware::CPU.arm?
-      url "https://github.com/ottdy-tools/cli/releases/download/totp/v#{version}/totp-v#{version}-darwin-arm64.tar.gz"
-      sha256 "d724517b4e85669ffffbc50902cbe7be12fa864386af085efc565154af405562"
-    end
-    if Hardware::CPU.intel?
-      url "https://github.com/ottdy-tools/cli/releases/download/totp/v#{version}/totp-v#{version}-darwin-amd64.tar.gz"
-      sha256 "40420d8a38a3fd334dd2908b0126377dc0e0eac1ba04d1ccd4374a4b79561aa2"
-    end
+  on_arm do
+    url "https://github.com/ottdy-tools/cli/releases/download/totp/v#{version}/totp-v#{version}-darwin-arm64.tar.gz"
+    sha256 "d724517b4e85669ffffbc50902cbe7be12fa864386af085efc565154af405562"
+  end
+  on_intel do
+    url "https://github.com/ottdy-tools/cli/releases/download/totp/v#{version}/totp-v#{version}-darwin-amd64.tar.gz"
+    sha256 "40420d8a38a3fd334dd2908b0126377dc0e0eac1ba04d1ccd4374a4b79561aa2"
   end
 
   def install
