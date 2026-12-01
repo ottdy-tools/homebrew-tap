@@ -7,7 +7,7 @@ Homebrew formulae for ottdy projects.
 ## Usage
 
 ```sh
-brew tap ottdy/tap
+brew tap ottdy-tools/tap
 brew install git-tidy
 brew install git-update-default
 brew install jg
@@ -18,15 +18,15 @@ brew install totp
 
 ### Moving from the previous tap name
 
-Homebrew keeps an installed tap under the name it was added with. If you tapped this repository under its previous organization name, uninstall its formulae, remove that tap, and install them again from `ottdy/tap`. List the tap names with `brew tap` and the installed formulae with `brew list --full-name`.
+Homebrew keeps an installed tap under the name it was added with. If you tapped this repository under its previous organization name, uninstall its formulae, remove that tap, and install them again from `ottdy-tools/tap`. List the tap names with `brew tap` and the installed formulae with `brew list --full-name`.
 
 ```sh
 brew uninstall <previous-tap>/<formula>
 brew untrust --tap <previous-tap>
 brew untap <previous-tap>
-brew tap ottdy/tap
-brew trust --tap ottdy/tap
-brew install ottdy/tap/<formula>
+brew tap ottdy-tools/tap
+brew trust --tap ottdy-tools/tap
+brew install ottdy-tools/tap/<formula>
 ```
 
 ## Local verification
