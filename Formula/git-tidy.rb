@@ -8,28 +8,28 @@
 class GitTidy < Formula
   desc "A CLI tool that finds done or stale local branches and batch-deletes them"
   homepage "https://github.com/ottdy-tools/cli/tree/main/apps/git-tidy"
-  version "0.8.0"
+  version "0.8.1"
   license "MIT"
 
   on_macos do
     if Hardware::CPU.arm?
       url "https://github.com/ottdy-tools/cli/releases/download/git-tidy/v#{version}/git-tidy-v#{version}-darwin-arm64.tar.gz"
-      sha256 "2ef42007032087d96422f466ebe33cb1453de89b0a3ffb9f982009d6eefcbd11"
+      sha256 "4e66bd2531bbd30941fdb380eb07d4d0f1d7b2943904544e9090788c0a2b1450"
     end
     if Hardware::CPU.intel?
       url "https://github.com/ottdy-tools/cli/releases/download/git-tidy/v#{version}/git-tidy-v#{version}-darwin-amd64.tar.gz"
-      sha256 "bfefe29434789df7f4db5717bcab7dbc6af7b7b0ff5be814bd75f17aa520d985"
+      sha256 "36f9e18f71085d8221aea1ab35f4a0f37dccfe1a481aacab58be394d6ee9e661"
     end
   end
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
       url "https://github.com/ottdy-tools/cli/releases/download/git-tidy/v#{version}/git-tidy-v#{version}-linux-amd64.tar.gz"
-      sha256 "4da8557896cf2d0ad9602a67982bd17d5fe75832d3e5260b8cc780eaa4a1575c"
+      sha256 "4262c2c086e5e75d702f5c4861c624fca5a81d985f5da88bb99b46659b9d3035"
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
       url "https://github.com/ottdy-tools/cli/releases/download/git-tidy/v#{version}/git-tidy-v#{version}-linux-arm64.tar.gz"
-      sha256 "64dfe5de41a9e63df6f7f6b249dec451e6cedb79a5c391abc993f1db668950d0"
+      sha256 "15b3b2e61e42b8a9040c6e12bc3785de080cb968cfe69b199969ee94ca8d7fc0"
     end
   end
 
