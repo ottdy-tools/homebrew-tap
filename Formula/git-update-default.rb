@@ -8,28 +8,28 @@
 class GitUpdateDefault < Formula
   desc "Switch the current repo to the latest remote default branch"
   homepage "https://github.com/ottdy-tools/cli/tree/main/apps/git-update-default"
-  version "0.2.1"
+  version "0.2.2"
   license "MIT"
 
   on_macos do
     if Hardware::CPU.arm?
       url "https://github.com/ottdy-tools/cli/releases/download/git-update-default/v#{version}/git-update-default-v#{version}-darwin-arm64.tar.gz"
-      sha256 "f729a22c6ebbf266b144a047bbc931d384a8852144da1b5619b2d61ce260651b"
+      sha256 "60ccd17c87944d10c054a75463474bd2350eece4a135da762be4c95d573648e2"
     end
     if Hardware::CPU.intel?
       url "https://github.com/ottdy-tools/cli/releases/download/git-update-default/v#{version}/git-update-default-v#{version}-darwin-amd64.tar.gz"
-      sha256 "30e44013df871b52d4351da878c902a3e98ab0f1f2000ae1c578d728d86d95d7"
+      sha256 "455fb77a2c4b5e834ec50eee4d1b206e4c2d8a44dcb011c450a57c352fc27947"
     end
   end
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
       url "https://github.com/ottdy-tools/cli/releases/download/git-update-default/v#{version}/git-update-default-v#{version}-linux-amd64.tar.gz"
-      sha256 "c863288e2a1c1f75d963d13ea6233aeab07ed42709e59da51588e57df5467158"
+      sha256 "d1348d8c2e8097b75973d419053f350b426366a69a76fadb17dd8ce8d5146766"
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
       url "https://github.com/ottdy-tools/cli/releases/download/git-update-default/v#{version}/git-update-default-v#{version}-linux-arm64.tar.gz"
-      sha256 "2a3e01b21fa695b87a65fe5a5c6d04d103c5fb614caa844990c101184082c415"
+      sha256 "077a03ef230918c115faa48cbac57f2d7120bf1dfe64ae84d5d1079081f370ef"
     end
   end
 
