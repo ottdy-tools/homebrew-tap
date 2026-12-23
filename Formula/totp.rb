@@ -6,18 +6,18 @@
 class Totp < Formula
   desc "macOS Keychain-backed TOTP code generator"
   homepage "https://github.com/ottdy-tools/cli/tree/main/apps/totp"
-  version "1.1.2"
+  version "1.1.3"
   license "MIT"
 
   depends_on :macos
 
   on_arm do
     url "https://github.com/ottdy-tools/cli/releases/download/totp/v#{version}/totp-v#{version}-darwin-arm64.tar.gz"
-    sha256 "d724517b4e85669ffffbc50902cbe7be12fa864386af085efc565154af405562"
+    sha256 "8b01a1c2cec4dfd812086b71d5c31198a934b4d566a1b61d246f94bc17ecc9d5"
   end
   on_intel do
     url "https://github.com/ottdy-tools/cli/releases/download/totp/v#{version}/totp-v#{version}-darwin-amd64.tar.gz"
-    sha256 "40420d8a38a3fd334dd2908b0126377dc0e0eac1ba04d1ccd4374a4b79561aa2"
+    sha256 "867434b1b9ce02491783544ea8ab95c5203593c8ac7b026372d843afbaace7f3"
   end
 
   def install
