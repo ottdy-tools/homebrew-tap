@@ -14,11 +14,11 @@ class DiaTabsCli < Formula
 
   on_arm do
     url "https://github.com/ottdy-tools/cli/releases/download/dia-tabs-cli/v#{version}/dia-tabs-cli-v#{version}-darwin-arm64.tar.gz"
-    sha256 "0000000000000000000000000000000000000000000000000000000000000000"
+    sha256 "6d55a6fc593f671902381ea74127dde6cfe62a05902b34913a2eca0c0c884c51"
   end
   on_intel do
     url "https://github.com/ottdy-tools/cli/releases/download/dia-tabs-cli/v#{version}/dia-tabs-cli-v#{version}-darwin-amd64.tar.gz"
-    sha256 "0000000000000000000000000000000000000000000000000000000000000000"
+    sha256 "8d9cc0e00dba81e66a949ad500dc15a15dabf0b58c656deba79a5af26b206b44"
   end
 
   def install
