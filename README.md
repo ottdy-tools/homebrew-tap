@@ -8,6 +8,7 @@ Homebrew formulae for ottdy projects.
 
 ```sh
 brew tap ottdy-tools/tap
+brew install dia-tabs-cli
 brew install git-tidy
 brew install git-update-default
 brew install jg
@@ -15,6 +16,7 @@ brew install totp
 ```
 
 `totp` uses macOS Keychain and is available on macOS only.
+`dia-tabs-cli` controls Dia browser tabs through a bundled helper app and is available on macOS only (macOS 14 Sonoma or later).
 
 ### Moving from the previous tap name
 
@@ -60,6 +62,7 @@ Restart your shell after running the setup command for the tool you installed.
 
 | Formula | Description |
 |---------|-------------|
+| dia-tabs-cli | Read and tidy open Dia browser tabs through a helper app (macOS only) |
 | git-tidy | Safely deletes local branches whose upstream is gone |
 | git-update-default | Switch the current repo to the latest remote default branch |
 | jg | A frecency-based CLI for quickly jumping to Git repositories |
