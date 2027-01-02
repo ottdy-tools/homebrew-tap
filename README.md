@@ -44,7 +44,7 @@ sh scripts/check-editorconfig-hygiene.sh
 sh scripts/check-runtime-channel-contract.sh
 ```
 
-GitHub Actions checks Formula syntax and the runtime channel contract whenever Formula files, the contract script, the mise task, or the workflow changes.
+GitHub Actions checks repository text hygiene, Formula syntax, and the runtime channel contract whenever Formula files, either check script, `.editorconfig`, `.gitattributes`, the mise task, or the workflow changes.
 
 ## Shell integration
 
