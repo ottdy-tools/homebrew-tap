@@ -4,7 +4,10 @@ on:
   pull_request:
     paths:
       - "Formula/**/*.rb"
+      - "scripts/check-editorconfig-hygiene.sh"
       - "scripts/check-runtime-channel-contract.sh"
+      - ".editorconfig"
+      - ".gitattributes"
       - ".mise.toml"
       - ".github/workflows/formula-syntax.yml"
   push:
@@ -12,7 +15,10 @@ on:
       - main
     paths:
       - "Formula/**/*.rb"
+      - "scripts/check-editorconfig-hygiene.sh"
       - "scripts/check-runtime-channel-contract.sh"
+      - ".editorconfig"
+      - ".gitattributes"
       - ".mise.toml"
       - ".github/workflows/formula-syntax.yml"
 
@@ -25,12 +31,15 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - name: Check out repository
-        uses: actions/checkout@v4
+        uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
         with:
           persist-credentials: false
 
+      - name: Check repository text hygiene
+        run: sh scripts/check-editorconfig-hygiene.sh
+
       - name: Set up Ruby
-        uses: ruby/setup-ruby@v1
+        uses: ruby/setup-ruby@34b365e1e32b15356c6b9ac5c747c8bcfc9ffd5b # v1
         with:
           ruby-version: "3.3"
 
